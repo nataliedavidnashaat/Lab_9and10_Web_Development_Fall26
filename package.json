@@ -1,0 +1,26 @@
+{
+  "name": "lab_08_web_development_fall26",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Using Express, build a server on port 5000 that manages an in-memory array of book objects. Each book has id, title, author, year and available.",
+  "main": "test.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nataliedavidnashaat/Lab_08_Web_Development_Fall26.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nataliedavidnashaat/Lab_08_Web_Development_Fall26/issues"
+  },
+  "homepage": "https://github.com/nataliedavidnashaat/Lab_08_Web_Development_Fall26#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.12.2"
+  }
+}
