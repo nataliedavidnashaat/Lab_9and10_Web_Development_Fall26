@@ -2,11 +2,6 @@
 import mongoose from "mongoose";
 
 const bookSchema = new mongoose.Schema({
-    id: {
-        type: Number,
-        required: true,
-        unique: true
-    },
     title: {
         type: String,
         required: true
@@ -26,4 +21,4 @@ const bookSchema = new mongoose.Schema({
 
 const Book = mongoose.model("Book", bookSchema);
 
-module.exports = { Book };
+export default Book;
