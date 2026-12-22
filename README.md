@@ -1,14 +1,7 @@
 # Lab_09_Web_Development_Fall26
 Lab Task (Building a Course Management API (UdemyStyle) Using Express.js, MongoDB & Routers
-- Create a Database Schema called Courses
-- Your task is to build the backend for managing courses.
-- Each course should include:
-- Title
-- Description
-- Instructor name
-- Price
-- Category (e.g., Web Development, Design, Marketing)
-- Number of enrolled students (default = 0)
+- Create a Database Schema called Book
+
 Lab Task (Building a Course Management API (UdemyStyle) Using Express.js, MongoDB & Routers
 - Students must:
 - Build an Express server.
