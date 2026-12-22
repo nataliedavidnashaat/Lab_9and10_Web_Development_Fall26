@@ -9,7 +9,7 @@ const app = express();
 //middleware to turn JSON into JS object
 app.use(express.json());
 
-const url = process.env.MONGODB_URI;
+const url = process.env.MONGO_URI;
 
 const connectToMongoDB = async () => {
     try {
@@ -25,8 +25,9 @@ app.use("/books", bookRoutes);
 
 connectToMongoDB()
     .then(() => {
-        app.listen(5000, () => {
-            console.log("Server running on port 5000");
+       const PORT = process.env.PORT || 5000;
+        app.listen(PORT, () => {
+            console.log(`Server running on port ${PORT}`);
         });
     })
     .catch((error) => {

@@ -5,6 +5,7 @@
   "description": "Using Express, build a server on port 5000 that manages an in-memory array of book objects. Each book has id, title, author, year and available.",
   "main": "test.js",
   "scripts": {
+    "start": "node Server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
