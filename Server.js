@@ -1,35 +1,16 @@
-//create server
-import express from "express";
 import mongoose from "mongoose";
 import dotenv from "dotenv";
+import app from "./app.js";
 dotenv.config();
-import bookRoutes from "./routes/bookRoutes.js";
 
-const app = express();
-//middleware to turn JSON into JS object
-app.use(express.json());
+const PORT = process.env.PORT || 5000;
 
-const url = process.env.MONGO_URI;
-
-const connectToMongoDB = async () => {
-    try {
-        await mongoose.connect(url);
-        console.log("You successfully connected to MongoDB!");
-    } catch (err) {
-        console.log("MongoDB connection failed:", err.message);
-        throw err;
-    }
-};
-
-app.use("/books", bookRoutes);
-
-connectToMongoDB()
+mongoose.connect(process.env.MONGO_URI)
     .then(() => {
-       const PORT = process.env.PORT || 5000;
-        app.listen(PORT, () => {
-            console.log(`Server running on port ${PORT}`);
-        });
+        console.log("You successfully connected to MongoDB!");
+        app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
     })
-    .catch((error) => {
-        console.log(error);
+    .catch((err) => {
+        console.log("MongoDB connection failed:", err.message);
+        process.exit(1);
     });
